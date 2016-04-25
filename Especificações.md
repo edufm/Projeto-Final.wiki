@@ -1,8 +1,12 @@
 
 Base do Jogo:
 
+
 Python 3.5 e Tkinter
+
 Blender para Sprites
+
+
 
 Mínimo:
 
