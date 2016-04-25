@@ -7,15 +7,25 @@ Blender para Sprites
 Mínimo:
 
 Mapa de 15 X 15.
+
 3 Armas.
+
 1 Tipo de armadilha para os inimigos
+
 Coleta de armas no mapa
+
 3 Tipos de Inimigos.
+
 Sistema de combate com tiro linear.
+
 Sistema de combate corpo a corpo.
+
 Display do mapa, vida do player e munição.
+
 2 Ambições Razoáveis a definir
+
 Ranking com recordes online (Inimigos Mortos)
+
 
 Ambições Razoáveis:
 
