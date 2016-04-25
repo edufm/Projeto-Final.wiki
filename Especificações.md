@@ -7,7 +7,7 @@ Python 3.5 e Tkinter
 Blender para Sprites
 
 
-
+---------------------------------------------------
 Mínimo:
 
 -Mapa de 15 X 15.
